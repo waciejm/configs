@@ -57,7 +57,6 @@
             # keep-sorted start
             blender
             discord
-            libreoffice
             feh
             firefox
             gimp3
@@ -66,6 +65,7 @@
             gsettings-qt
             gthumb
             keepassxc
+            libreoffice
             openscad-unstable
             prusa-slicer
             signal-desktop
