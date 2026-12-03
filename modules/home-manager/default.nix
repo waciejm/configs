@@ -102,6 +102,7 @@
           nix-output-monitor
           ripgrep
           rsync
+          scooter
           sops
           taplo
           tdf
