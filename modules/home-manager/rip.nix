@@ -6,7 +6,7 @@
 }:
 {
   options.custom.rip = {
-    enable = lib.mkEnableOption "rm-improved with custom configuration";
+    enable = lib.mkEnableOption "rip2 with custom configuration";
   };
 
   config =
@@ -14,7 +14,7 @@
       cfg = config.custom.rip;
     in
     lib.mkIf cfg.enable {
-      home.packages = [ pkgs.rm-improved ];
+      home.packages = [ pkgs.rip2 ];
       home.sessionVariables.GRAVEYARD = "${config.home.homeDirectory}/.graveyard";
     };
 }
